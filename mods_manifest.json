@@ -524,6 +524,11 @@
       "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1"
     },
     {
+      "filename": "mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+      "size": 852635,
+      "sha256": "1d01f5796b9ae5040ce59eee5908a6e1ef3ce84e0a77f95b2f8d3b66f5de6742"
+    },
+    {
       "filename": "modernfix-neoforge-5.19.0+mc1.21.jar",
       "size": 471945,
       "sha256": "f210ae442b0a6e943d8260b67feca449ba57b627428d6cb6e3ba04c2f7a4ff23"
