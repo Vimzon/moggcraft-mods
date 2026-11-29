@@ -664,6 +664,11 @@
       "sha256": "c3e8cceaff4b2a1c9d359f3cda6d04b63a4d7ecabeca9bffa7963c6b8482f309"
     },
     {
+      "filename": "sitandlay-1.6.jar",
+      "size": 484240,
+      "sha256": "ad57addd4b53749954a001764e1d3419fdd95af7af132228fd35602b71e23cc2"
+    },
+    {
       "filename": "sliceanddice-4.3.4-neoforge.jar",
       "size": 1356389,
       "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
