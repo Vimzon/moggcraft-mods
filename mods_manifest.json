@@ -589,6 +589,11 @@
       "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
     },
     {
+      "filename": "protection_pixel-2.2.1-neoforge-1.21.1.jar",
+      "size": 2608196,
+      "sha256": "a496e6263a0c2cd4341f05a1a71085e467cfe85b453a6aef1c38f614b61129f4"
+    },
+    {
       "filename": "puffish_attributes-0.8.3-1.21-neoforge.jar",
       "size": 234307,
       "sha256": "0f8f27569a5b9d07ba6c1ca2c922649e6ce2d5253bfc00a1e522df5fc56caeee"
