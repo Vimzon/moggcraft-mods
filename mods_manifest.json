@@ -534,11 +534,6 @@
       "sha256": "f210ae442b0a6e943d8260b67feca449ba57b627428d6cb6e3ba04c2f7a4ff23"
     },
     {
-      "filename": "mogg_builder_creative-1.0.0.jar",
-      "size": 64578,
-      "sha256": "a216dfb4d7a5dedc49a9118ef92cdc9adaba64d5f680670fdf29dbc374b917ca"
-    },
-    {
       "filename": "moggchat-2.1.0.jar",
       "size": 15435,
       "sha256": "138698d2b4ac872678430f4ff121118b434c4a13a9793a8dff797ec34caa361f"
