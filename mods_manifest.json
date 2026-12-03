@@ -264,6 +264,16 @@
       "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
     },
     {
+      "filename": "create_aeronautics_transmission_linkage-0.2.9.jar",
+      "size": 736565,
+      "sha256": "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41"
+    },
+    {
+      "filename": "create_connected-1.3.4-mc1.21.1.jar",
+      "size": 6806594,
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+    },
+    {
       "filename": "create_power_loader-2.0.5-mc1.21.1.jar",
       "size": 442369,
       "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
@@ -670,8 +680,8 @@
     },
     {
       "filename": "serverpanel-1.21.1-1.0.0.jar",
-      "size": 9431036,
-      "sha256": "406f6780640d0c175f2992aa206dee3e6786cca20bb657ff1756b14266e0bd9a"
+      "size": 9433473,
+      "sha256": "62c38571e46480fed1a766b832950ecf57ee9b2605063299743a2a4485a56ee3"
     },
     {
       "filename": "simpleauth-5.3.0.jar",
