@@ -484,6 +484,11 @@
       "sha256": "07d8cb7ac1f7ef81f17ae00bfd84c92c18ac0398e83e64a27d91717969316bc0"
     },
     {
+      "filename": "kubethaum-1.21.1-1.3.1.jar",
+      "size": 129748,
+      "sha256": "ace64f532bc30d163d1cca95f0c19796ba454e0572383f5320e4e054b9de8395"
+    },
+    {
       "filename": "libIPN-neoforge-1.21.1-6.6.3.jar",
       "size": 626146,
       "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b"
