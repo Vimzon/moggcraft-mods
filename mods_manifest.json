@@ -94,11 +94,6 @@
       "sha256": "be487894e2d6dcd742a18af83f4f652c458449ff6cf9c86e579b70aac187007f"
     },
     {
-      "filename": "MoggPillars.jar",
-      "size": 88011,
-      "sha256": "ed1c61ce57d4c4e77d775aafb9398515dea4ff3565426044bd71430fbe518f31"
-    },
-    {
       "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "size": 73938,
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
@@ -572,6 +567,11 @@
       "filename": "moggclear-1.0.0.jar",
       "size": 140967,
       "sha256": "b862efb598b69aae90132002a5008dd47ef32ded7ef1030df5fc2316363b3c40"
+    },
+    {
+      "filename": "moggpillars-1.21.1-1.4.2.jar",
+      "size": 104230,
+      "sha256": "d94e8821ba257b0433347b5269fd97c6433392fe2f87a86f69bf43562fe7b89a"
     },
     {
       "filename": "moreculling-neoforge-1.21.1-1.0.10.jar",
