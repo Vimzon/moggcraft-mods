@@ -529,6 +529,11 @@
       "sha256": "ebcfd1238c323f21d022102270fbc1d172eb6f055936b345bc08b1ca2c9ef8c3"
     },
     {
+      "filename": "ly-lucky-blocks-v1.3.3.jar",
+      "size": 455886,
+      "sha256": "8aadba6b789c8c62b349061a9a3736c86ccc92093fd49edc63c6f766e5408d4b"
+    },
+    {
       "filename": "madmans_dreams-1.21.1-0.41.2.jar",
       "size": 7202681,
       "sha256": "ce8a81fb04702379eef2db5aaccda55fba0eed8d6876beca20a21dae5da4e27d"
@@ -569,9 +574,9 @@
       "sha256": "b862efb598b69aae90132002a5008dd47ef32ded7ef1030df5fc2316363b3c40"
     },
     {
-      "filename": "moggpillars-1.21.1-1.4.3.jar",
-      "size": 109296,
-      "sha256": "22719a0caee6d0bd98a8defee9c1598fa53d5589f56f04a1837fd20993c95e42"
+      "filename": "moggpillars-1.21.1-1.5.1.jar",
+      "size": 129493,
+      "sha256": "857ec268d1cde7f8afc5581940d0e1dbbba1ce15690788712b5f07bd87594b07"
     },
     {
       "filename": "moreculling-neoforge-1.21.1-1.0.10.jar",
