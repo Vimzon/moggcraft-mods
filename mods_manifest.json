@@ -279,6 +279,11 @@
       "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
     },
     {
+      "filename": "create_radar-5.1.3-1.21.1.jar",
+      "size": 5736688,
+      "sha256": "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25"
+    },
+    {
       "filename": "create_submarine-3.4.8.jar",
       "size": 12435647,
       "sha256": "fbba14e1fd94420903f6515820378fd76eba935edef6914f36faa42db84816ef"
