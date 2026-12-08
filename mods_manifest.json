@@ -559,6 +559,11 @@
       "sha256": "d40789ad40e5643ae232a07b4535135fe56585c12538bc30158076f956aab081"
     },
     {
+      "filename": "magneutica-1.1.0.jar",
+      "size": 647222,
+      "sha256": "89c93bc8c8fc50224ab324296d211533acb0f6f31148fe6fe1e66c0966a0e40c"
+    },
+    {
       "filename": "manicule-neoforge-1.21.1-1.0.1.jar",
       "size": 11485,
       "sha256": "31c43f17258289f86755d3d5862f543303851fbbcdfa7b74f8df701b76ca7cdd"
