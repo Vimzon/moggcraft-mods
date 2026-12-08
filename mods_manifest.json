@@ -334,6 +334,11 @@
       "sha256": "399db26cad876023067e135d08b2e91b125afa6311dd56ff9affe4d8d4828976"
     },
     {
+      "filename": "deployer-1.1.0.jar",
+      "size": 2087298,
+      "sha256": "6f6c91106aef65840bbfcb01eb68671ccbb246e37cdfe042ef50a5b93e48d91b"
+    },
+    {
       "filename": "dimworldborder-1.21.1-1.1.1-universal.jar",
       "size": 283311,
       "sha256": "c90ae5e76ea622f2ba19160a3cb742f4a2d4a876ce01eadb6fb70fd3d5d115b7"
@@ -672,6 +677,11 @@
       "filename": "sable-neoforge-1.21.1-2.0.6.jar",
       "size": 12989343,
       "sha256": "7e45da098a5aad1de43d0d1ffbff8d18e67bcfbb66d234fbbdb55c7411c44a7d"
+    },
+    {
+      "filename": "santa_logistics-1.1.2-1.21.1-neoforge.jar",
+      "size": 1530308,
+      "sha256": "09a9bba1875ab765e84607e2a76050eaecedae345452718db9ad508017eed237"
     },
     {
       "filename": "scalablelux-stub-1.0.0.jar",
