@@ -459,6 +459,11 @@
       "sha256": "ce96d526170b387521963fbf988ecb2a75f8a4839aeeb1e8e397d2e9db96c39c"
     },
     {
+      "filename": "interiors-0.6.1.v3.jar",
+      "size": 471085,
+      "sha256": "d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6"
+    },
+    {
       "filename": "inventoryhud.neoforged.1.21.1-3.4.28.jar",
       "size": 236206,
       "sha256": "1bbd368273b299857ccdb236d096169d289513f67e7561d4743375b55f5a584a"
