@@ -339,6 +339,11 @@
       "sha256": "399db26cad876023067e135d08b2e91b125afa6311dd56ff9affe4d8d4828976"
     },
     {
+      "filename": "dashpanels-2.1+neoforge1.21.1.jar",
+      "size": 891155,
+      "sha256": "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b"
+    },
+    {
       "filename": "deployer-1.1.0.jar",
       "size": 2087298,
       "sha256": "6f6c91106aef65840bbfcb01eb68671ccbb246e37cdfe042ef50a5b93e48d91b"
@@ -599,9 +604,9 @@
       "sha256": "b862efb598b69aae90132002a5008dd47ef32ded7ef1030df5fc2316363b3c40"
     },
     {
-      "filename": "moggpillars-1.21.1-1.5.6.jar",
-      "size": 154535,
-      "sha256": "8289af26defe9bd285f699d511ba0cea4afb6328f0dcbea968350fdec6521019"
+      "filename": "moggpillars-1.21.1-1.5.8.jar",
+      "size": 155010,
+      "sha256": "90d91a87b0c7d01a19495b2bb4960a5f031bbf565bf3d587dde9f0659c0f0b5a"
     },
     {
       "filename": "moreculling-neoforge-1.21.1-1.0.10.jar",
